@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "configsave",
+        "uuid": 17929335,
+        "checksum": "2jh8cs"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
